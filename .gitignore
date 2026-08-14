@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+.idea/
+.vscode/
+
+venv/
+.env
+
+models/
+*.h5
+*.keras
+
+train/
+test/
